@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_desc">Lê o texto da tela de ofertas do Uber e da 99 Motorista para mostrar se a corrida vale a pena. Nada é enviado para fora do celular.</string>
+</resources>
